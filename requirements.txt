@@ -1,0 +1,9 @@
+# 复现环境：Python 3.10，CPU 版 PyTorch
+# PyTorch CPU 安装见 README.md 第 2 节
+torch>=2.0
+numpy>=1.22
+pandas>=1.4
+scikit-learn>=1.1
+scipy>=1.7
+tqdm>=4.66
+pyyaml

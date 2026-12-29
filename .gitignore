@@ -1,0 +1,27 @@
+.ipynb_checkpoints/
+*.xlsx
+.idea/
+__pycache__/
+.DS_Store
+*.pyc
+figure/
+doc/
+model/
+search.py
+*.pkl
+.vscode/
+
+# 数据集原始文件与生成产物（脚本保留，数据不入库）
+data/**/*.csv
+data/**/*.zip
+data/**/*.dat
+data/**/ml-1m-raw/
+
+# 运行日志、预测结果与模型权重
+log/
+*.pt
+*.ckpt
+
+# 虚拟环境
+.venv/
+venv/
