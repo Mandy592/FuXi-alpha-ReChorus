@@ -145,4 +145,4 @@ repo/
 
 ## 附录：代码仓库
 
-仓库地址（推送后补充）：https://github.com/【待补充仓库地址】
+仓库地址：https://github.com/Mandy592/FuXi-alpha-ReChorus
