@@ -59,15 +59,15 @@ python data/MovieLens_1M/prepare_ml1m_topk.py
 # FuXi-α（论文配置：2 层、1 头、dqk/dv=50）
 python main.py --model_name FuXi --path ../data/ --dataset Grocery_and_Gourmet_Food \
     --emb_size 50 --num_layers 2 --num_heads 1 --dv 50 --dqk 50 --ffn_multiply 1 \
-    --history_max 50 --dropout 0.2 --lr 1e-3 --batch_size 256 --epoch 10 --early_stop 4
+    --history_max 20 --dropout 0.2 --lr 1e-3 --batch_size 256 --epoch 10 --early_stop 4
 
 # 基线 SASRec
 python main.py --model_name SASRec --path ../data/ --dataset Grocery_and_Gourmet_Food \
-    --emb_size 64 --num_layers 1 --num_heads 4 --history_max 50 --dropout 0.2 --lr 1e-3
+    --emb_size 64 --num_layers 1 --num_heads 4 --history_max 20 --dropout 0.2 --lr 1e-3
 
 # 基线 GRU4Rec
 python main.py --model_name GRU4Rec --path ../data/ --dataset Grocery_and_Gourmet_Food \
-    --emb_size 64 --hidden_size 64 --history_max 50 --dropout 0.2 --lr 1e-3
+    --emb_size 64 --hidden_size 64 --history_max 20 --dropout 0.2 --lr 1e-3
 ```
 
 数据集换成 `MovieLens_1M` 即可在第二个数据集上重复。统一超参：Adam，学习率 1e-3，l2=0，
